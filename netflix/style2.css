@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    /* background-color: black; */
+    text-transform: capitalize;
+}
+
+.main {
+    background-image: url(assets/images/bg.png);
+    height: 80vh;
+    position: relative;
+    background-size: max(1500px, 100vw);
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.main .box {
+    position: absolute;
+    top: 0%;
+    height: 80vh;
+    width: 100%;
+    opacity: 0.44;
+    background-color: black;
+}
+
+head {
+    color: white;
+}
+
+nav {
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+
+nav img {
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.head {
+    font-family: "Martel Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    position: relative;
+    color: white;
+}
+
+.head> :nth-child(-n+2) {
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 70px;
+}
+
+.head> :nth-child(3) {
+    font-weight: 500;
+    font-size: 20px;
+    margin: 15px;
+}
+
+.head> :nth-child(4) {
+    font-weight: 400;
+    font-size: 16px;
+    margin: 15px;
+}
+
+.confi:first-child {
+    border: 2px solid black;
+    height: 20px;
+}
+
+.confi :nth-child(2) {
+    background-color: red;
+    padding: 15px;
+    border: none;
+    font-weight: 500;
+    font-size: 24px;
+    Line-height: 24px;
+    color: white;
+    border-radius: 12px;
+}
+
+.movies.m1 {
+    background-image: url("https://occ-0-2590-2186.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABY3Tem_JA50tpgQoPcZ6MNtuLjJZgTLfkRwUnJRK3F78XECeX3gt7fdpXaTXiAWxQdQY40AYMqi03KpfCpZEcsVnCf6MoWoo_EAdKzVeopZmLRaIeinZ7TsLcs_VOCHcqYlm.webp?r=88f");
+
+}
